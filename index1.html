@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matoshree Grih Udyog | 100% Shuddh Gavran Swad</title>
+
+    <!-- Correct Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1, h2, h3, .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background-color: #fbf5eb;
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(217, 119, 6, 0.08) 0%, transparent 25%),
+                radial-gradient(circle at 90% 80%, rgba(154, 52, 18, 0.08) 0%, transparent 25%),
+                radial-gradient(#d97706 0.6px, transparent 0.6px);
+            background-size: 100% 100%, 100% 100%, 28px 28px;
+        }
+
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgba(120, 53, 15, 0.15);
+        }
+    </style>
+</head>
+
+<body class="bg-[#fcf8f2] text-[#2c1810] antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-[#7c2d12] text-white py-4 px-6 shadow-md sticky top-0 z-50">
+
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+
+            <div class="flex items-center space-x-3">
+
+                <span class="text-2xl">🌿</span>
+
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold text-[#fef3c7] leading-none">
+                        Matoshree Grih Udyog
+                    </h1>
+
+                    <p class="text-[11px] text-[#fde68a] tracking-wider mt-1">
+                        100% Shuddh Gavran Swad
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="hidden md:flex space-x-7 text-sm font-medium text-[#fef3c7]">
+
+                <a href="#products" class="hover:text-amber-300 transition">Products</a>
+
+                <a href="#story" class="hover:text-amber-300 transition">Hamari Kahani</a>
+
+                <a href="#khaasiyat" class="hover:text-amber-300 transition">Khaasiyat</a>
+
+                <a href="#contact" class="hover:text-amber-300 transition">Contact</a>
+
+            </div>
+
+            <a href="#products"
+               class="bg-[#d97706] hover:bg-[#b45309] text-white px-5 py-2 rounded-lg font-semibold text-sm shadow transition">
+
+                Order Karein
+
+            </a>
+
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <header class="hero-bg py-14 md:py-20 px-6 border-b border-amber-200/80">
+
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+
+            <div class="md:col-span-6 text-center md:text-left">
+
+                <span class="inline-block bg-[#fef3c7] border border-[#f59e0b]/40 text-[#78350f] text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm">
+
+                    ✨ 100% Gharghuti & Bina Milawat
+
+                </span>
+
+                <h2 class="text-4xl md:text-5xl font-extrabold text-[#451a03] mt-5 leading-[1.18]">
+
+                    Gaon ki Mitti, Maa ke Haath ka Asli Swad
+
+                </h2>
+
+                <p class="text-[#573a2e] mt-4 text-base leading-relaxed">
+
+                    Gaon mein poori safai aur paramparik tareeke se taiyar shuddh masale, papad aur kurdaya — seedha Amravati ke har ghar tak.
+
+                </p>
+
+                <div class="mt-7 flex flex-wrap gap-3.5 justify-center md:justify-start">
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSefvSzsopkJu83-AFzXyVHdnyuuBpbKFTv-y4k2XiZRhOglfQ/viewform?usp%3Dheader"
+                       target="_blank"
+                       class="bg-[#259b48] hover:bg-[#1e823b] text-white font-semibold px-6 py-3 rounded-lg shadow-md transition flex items-center gap-2">
+
+                        <span>📲</span> Online Order Karein
+
+                    </a>
+
+                    <a href="#products"
+                       class="bg-white border border-stone-300 hover:bg-amber-50 text-[#451a03] font-semibold px-6 py-3 rounded-lg shadow-sm transition">
+
+                        Rate List Dekhein
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="md:col-span-6 relative">
+
+                <div class="bg-white p-2.5 rounded-2xl shadow-xl border border-amber-200/60">
+
+                    <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d"
+alt="Indian Spices">
+
+                </div>
+
+                <div class="absolute -bottom-5 left-2 md:-left-6 bg-[#fcf8f2] border border-amber-300 px-4 py-3 rounded-xl shadow-lg flex items-center gap-3">
+
+                    <span class="text-2xl">🚚</span>
+
+                    <div>
+                        <p class="text-xs font-bold text-[#451a03]">
+                            Amravati Free
+                        </p>
+
+                        <p class="text-xs text-[#78350f]">
+                            Home & PG Delivery
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Products Section -->
+    <section id="products" class="max-w-6xl mx-auto py-16 px-6">
+
+        <div class="text-center mb-12">
+
+            <h3 class="text-3xl md:text-4xl font-bold text-[#451a03]">
+                Hamare Khas Products
+            </h3>
+
+            <div class="flex items-center justify-center gap-2 mt-2">
+
+                <span class="w-10 h-0.5 bg-amber-600"></span>
+
+                <span class="text-amber-600 text-xs">❖</span>
+
+                <span class="w-10 h-0.5 bg-amber-600"></span>
+
+            </div>
+
+        </div>
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+            <!-- Product 1 -->
+            <div class="product-card bg-white rounded-2xl shadow-md border border-amber-200/70 p-4 flex flex-col justify-between">
+
+                <div>
+
+                    <div class="relative rounded-xl overflow-hidden h-52">
+
+                       <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d"
+alt="Kanda Lasun Masala">
+
+                        <span class="absolute top-3 right-3 bg-[#fffbeb]/95 text-[#78350f] text-xs font-semibold px-3 py-1 rounded-full shadow">
+
+                            Best Seller
+
+                        </span>
+
+                    </div>
+
+                    <div class="mt-4 px-1">
+
+                        <h4 class="font-bold text-lg text-[#2c1810]">
+                            Gavran Kanda Lasun Masala
+                        </h4>
+
+                        <p class="text-xs text-gray-600 mt-1">
+                            Gaon ki mirchi aur desi khade masalon se taiyar khas chatpata swad.
+                        </p>
+
+                        <p class="mt-3">
+
+                            <span class="font-bold text-lg text-[#d97706]">
+                                ₹120
+                            </span>
+
+                            <span class="text-sm text-gray-500">
+                                / 250g
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSefvSzsopkJu83-AFzXyVHdnyuuBpbKFTv-y4k2XiZRhOglfQ/viewform?usp=publish-editor"
+                       target="_blank"
+                       class="block w-full text-center bg-[#259b48] hover:bg-[#1e823b] text-white font-semibold py-2.5 rounded-lg transition shadow-sm">
+
+                        Order Karein →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card bg-white rounded-2xl shadow-md border border-amber-200/70 p-4 flex flex-col justify-between">
+
+                <div>
+
+                    <div class="relative rounded-xl overflow-hidden h-52">
+
+                        <img src="https://images.unsplash.com/photo-1756361946964-f835b200d5d2?auto=format&fit=crop&w=900&q=80"
+alt="Shuddh Haldi Powder"
+class="w-full h-full object-cover">
+
+                        <span class="absolute top-3 right-3 bg-[#fffbeb]/95 text-[#78350f] text-xs font-semibold px-3 py-1 rounded-full shadow">
+
+                            100% Pure
+
+                        </span>
+
+                    </div>
+
+                    <div class="mt-4 px-1">
+
+                        <h4 class="font-bold text-lg text-[#2c1810]">
+                            Shuddh Gaon ki Haldi Powder
+                        </h4>
+
+                        <p class="text-xs text-gray-600 mt-1">
+                            Bina kisi artificial rang ya milawat ke ghar par pisi hui khushbudar haldi.
+                        </p>
+
+                        <p class="mt-3">
+
+                            <span class="font-bold text-lg text-[#d97706]">
+                                ₹90
+                            </span>
+
+                            <span class="text-sm text-gray-500">
+                                / 250g
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSefvSzsopkJu83-AFzXyVHdnyuuBpbKFTv-y4k2XiZRhOglfQ/viewform?usp%3Dheader"
+                       target="_blank"
+                       class="block w-full text-center bg-[#259b48] hover:bg-[#1e823b] text-white font-semibold py-2.5 rounded-lg transition shadow-sm">
+
+                        Order Karein →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card bg-white rounded-2xl shadow-md border border-amber-200/70 p-4 flex flex-col justify-between">
+
+                <div>
+
+                    <div class="relative rounded-xl overflow-hidden h-52">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Urad_Indian_Papad.jpg"
+alt="Gharghuti Udad Papad"
+class="w-full h-full object-cover">
+
+                        <span class="absolute top-3 right-3 bg-[#fffbeb]/95 text-[#78350f] text-xs font-semibold px-3 py-1 rounded-full shadow">
+
+                            Handmade
+
+                        </span>
+
+                    </div>
+
+                    <div class="mt-4 px-1">
+
+                        <h4 class="font-bold text-lg text-[#2c1810]">
+                            Gharghuti Udad Papad & Kurdaya
+                        </h4>
+
+                        <p class="text-xs text-gray-600 mt-1">
+                            Gaon ki dhoop mein sukhaye hue kurkure aur swadisht traditional papad.
+                        </p>
+
+                        <p class="mt-3">
+
+                            <span class="font-bold text-lg text-[#d97706]">
+                                ₹110
+                            </span>
+
+                            <span class="text-sm text-gray-500">
+                                / 250g
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSefvSzsopkJu83-AFzXyVHdnyuuBpbKFTv-y4k2XiZRhOglfQ/viewform?usp%3Dheader"
+                       target="_blank"
+                       class="block w-full text-center bg-[#259b48] hover:bg-[#1e823b] text-white font-semibold py-2.5 rounded-lg transition shadow-sm">
+
+                        Order Karein →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Hamari Kahani -->
+    <section id="story" class="bg-[#fbf5eb] py-12 px-6">
+
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h3 class="text-3xl font-bold text-[#451a03]">
+                Hamari Kahani
+            </h3>
+
+            <p class="text-[#573a2e] mt-4 leading-relaxed">
+                Matoshree Grih Udyog mein hum paramparik gavran swad aur gharghuti taiyari ko mahatva dete hain. Hamara prayas hai ki har ghar tak apnepan ka swad pahunche.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Khaasiyat Section -->
+    <section id="khaasiyat" class="bg-[#7c2d12] text-amber-50 py-12 px-4">
+
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+
+            <div class="bg-[#571d0c]/50 p-5 rounded-xl">
+
+                <h5 class="font-bold text-lg text-amber-300">
+                    🌱 100% Shuddh & Natural
+                </h5>
+
+                <p class="text-sm text-orange-100 mt-1">
+                    Koi artificial color ya chemical nahi.
+                </p>
+
+            </div>
+
+            <div class="bg-[#571d0c]/50 p-5 rounded-xl">
+
+                <h5 class="font-bold text-lg text-amber-300">
+                    👩‍🍳 Maa ke Haathon ka Swad
+                </h5>
+
+                <p class="text-sm text-orange-100 mt-1">
+                    Gaon mein poori safai se taiyar.
+                </p>
+
+            </div>
+
+            <div class="bg-[#571d0c]/50 p-5 rounded-xl">
+
+                <h5 class="font-bold text-lg text-amber-300">
+                    🚚 Amravati Free Delivery
+                </h5>
+
+                <p class="text-sm text-orange-100 mt-1">
+                    Gopal Nagar, VMV, aur aas-paas direct delivery.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-stone-950 text-stone-400 text-center py-6 px-4 text-sm">
+
+        <p class="font-bold text-lg text-amber-200 serif-font">
+            🌿 Matoshree Grih Udyog
+        </p>
+
+        <p class="mt-1 text-stone-300">
+            Order & Enquiry: matoshreegrihudyog@gmail.com | Amravati, Maharashtra
+        </p>
+
+        <p class="mt-2">
+            © 2026 Matoshree Grih Udyog. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
